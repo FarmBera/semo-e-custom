@@ -81,7 +81,7 @@
 			<Key at="0x6D" value="T==101 ? 0x3263 : T==102 ? 0x300D : T==103 ? 0x300F : P ? 0x2026 : H3|R_"/>
 			<Key at="0x6E" value="T==101 ? 0x3266 : T==102 ? 0x300C : T==103 ? 0x300E : P ? N&amp;2 ? 0x261E : 0x2015 : H3|S_"/>
 			<Key at="0x6F" value="T==101 ? 0x3265 : T==102 ? 0x2196 : T==103 ? 0x21D6 : P ? N&amp;2 ? 0x3011 : 0x3009 : H3|B_"/>
-			<Key at="0x70" value="T==101 ? 0x326C : T==102 ? 0x2197 : T==103 ? 0x21D7 : P ? 0x3B : 0x2E"/>
+			<Key at="0x70" value="T==101 ? 0x326C : T==102 ? 0x2197 : T==103 ? 0x21D7 : P ? 0x3B : H3|K_"/>
 			<Key at="0x71" value="T==101 ? 0x25C1 : T==102 ? 0x2190 : T==103 ? 0x21D0 : P ? N&amp;2 ? 0x2195 : 0x2194 : H3|_S"/>
 			<Key at="0x72" value="T==101 ? 0x25B7 : T==102 ? 0x2192 : T==103 ? 0x21D2 : P ? N&amp;2 ? 0x2605 : 0x2606 : H3|EO"/>
 			<Key at="0x73" value="T==101 ? 0x25A1 : T==102 ? 0x25A3 : T==103 ? 0x25A0 : P ? N&amp;2 ? 0x21E9 : 0x2193 : H3|_N"/>
@@ -220,7 +220,7 @@
 			</KeyProgram>
 			<KeyProgram key="VK_OEM_PERIOD" flag="ShiftMask|CtrlMask|AltMask">
 				<Program event="DOWN" top="0" middle="v=V" bottom="0"/>
-				<Program event="UP" top="2" middle="v=V" bottom="v&lt;1 ? 0 : C1|1"/>
+				<Program event="UP" top="2" middle="v=V" bottom="v&lt;1 ? (!D&amp;&amp;E==0x1F4&amp;&amp;!F ? H3|0x1F60000 : 0) : C1|1"/>
 			</KeyProgram>
 		</KeyProgramTable>
 	</InputSchemeSetting>
@@ -518,6 +518,8 @@
 			<UnitMix unit="JUNG" a="500" b="I_" to="OI"/>
 			<UnitMix unit="JUNG" a="500" b="FI" to="YAO"/>
 			<UnitMix unit="JUNG" a="500" b="500" to="YO"/>
+			<UnitMix unit="JUNG" a="500" b="502" to="YOYA"/>
+			<UnitMix unit="JUNG" a="502" b="500" to="YOYA"/>
 			<UnitMix unit="JONG" a="G_" b="G_" to="GG"/>
 			<UnitMix unit="JONG" a="G_" b="N_" to="GN"/>
 			<UnitMix unit="JONG" a="G_" b="D_" to="GS"/>
@@ -672,14 +674,14 @@
 		<UnitAbbrTable/>
 		<AutomataTable default="0">
 			<Automata state="0" value="A|B|C ? 1 : 0" default="0" remark="초기 상태"/>
-			<Automata state="1" value="A|B|C ? 1 : 0" default="0"/>
+			<Automata state="1" value="B==0x1F6 ? -3 : A|B|C ? 1 : 0" default="0"/>
 		</AutomataTable>
 		<Extra>
 			<Bksp key="1" value1="0" value2="BySyllable" condition1="0" condition2="0"/>
 			<Bksp key="2" value1="BySyllable" value2="ByUnitStep" condition1="0" condition2="0"/>
 			<Bksp key="3" value1="0" value2="BySyllable" condition1="0" condition2="0"/>
 			<Bksp key="4" value1="0" value2="BySyllable" condition1="0" condition2="0"/>
-			<Timer key="1" value1="0" value2="0" condition1="T&lt;100 ? 40 : 0" condition2="s==2 ? (s=0, KY|0x20) : 0"/>
+			<Timer key="1" value1="0" value2="0" condition1="T&lt;100 ? 40 : 0" condition2="s==2 ? (s=0, KY|0x20) : !D&amp;&amp;E==0x1F4&amp;&amp;!F ? H3|0x1F60000 : 0"/>
 			<Timer key="2" value1="-2" value2="0" condition1="0" condition2="0"/>
 			<Timer key="3" value1="-2" value2="0" condition1="0" condition2="0"/>
 		</Extra>
@@ -2004,6 +2006,7 @@
 		<UserCandiTable/>
 		<UserKeyTable doobeolchk="T&lt;=1"/>
 		<HanSubstTable numeric="">
+			<HanSubst from="ᅟᆄ" to="."/>
 			<HanSubst from="ᄀᅠᆨ" to="국가"/>
 			<HanSubst from="ᄀᅠᆩ" to="공격"/>
 			<HanSubst from="ᄀᅠᇺ" to="국민"/>
