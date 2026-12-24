@@ -220,7 +220,7 @@
 			</KeyProgram>
 			<KeyProgram key="VK_OEM_PERIOD" flag="ShiftMask|CtrlMask|AltMask">
 				<Program event="DOWN" top="0" middle="v=V" bottom="0"/>
-				<Program event="UP" top="2" middle="v=V" bottom="v&lt;1 ? (!D&amp;&amp;E==0x1F4&amp;&amp;!F ? H3|0x1F60000 : 0) : C1|1"/>
+				<Program event="UP" top="2" middle="v=V" bottom="v&lt;1 ? !D&amp;&amp;E==0x1F4&amp;&amp;!F ? H3|0x1F60000 : 0 : C1|1"/>
 			</KeyProgram>
 		</KeyProgramTable>
 	</InputSchemeSetting>
@@ -2187,7 +2187,7 @@
 			<HanSubst from="ᄄᅠᆷ" to="도움"/>
 			<HanSubst from="ᄄᅠᆸ" to="도입"/>
 			<HanSubst from="ᄄᅠᆺ" to="되었"/>
-			<HanSubst from="ᄄᅠᆼ" to="운동"/>
+			<HanSubst from="ᄄᅠᆼ" to="이동"/>
 			<HanSubst from="ᄄᅠᇂ" to="어떻"/>
 			<HanSubst from="ᄄힻ" to="은데"/>
 			<HanSubst from="ᄄힼ" to="의도"/>
@@ -2533,6 +2533,7 @@
 			<HanSubst from="ᄞᅢᆼ" to="개방"/>
 			<HanSubst from="ᄞᅥ" to="커피"/>
 			<HanSubst from="ᄞᅦ" to="쁘게 "/>
+			<HanSubst from="ᄞᅧᆫ" to="변경"/>
 			<HanSubst from="ᄞᅧᆯ" to="판결"/>
 			<HanSubst from="ᄞᅧᆼ" to="평가"/>
 			<HanSubst from="ᄞᅩ" to="보고"/>
@@ -2859,6 +2860,7 @@
 			<HanSubst from="ᄲᅥ" to="서서히"/>
 			<HanSubst from="ᄲᅥᆨ" to="해석"/>
 			<HanSubst from="ᄲᅥᆼ" to="시청"/>
+			<HanSubst from="ᄲᅦ" to="하세요. "/>
 			<HanSubst from="ᄲᅦᆫ" to="센티"/>
 			<HanSubst from="ᄲᅧᆫ" to="현실"/>
 			<HanSubst from="ᄲᅧᆼ" to="형사"/>
@@ -2922,7 +2924,7 @@
 			<HanSubst from="ᄶᅥ" to="아저씨"/>
 			<HanSubst from="ᄶᅥᆨ" to="참석"/>
 			<HanSubst from="ᄶᅥᆫ" to="조선"/>
-			<HanSubst from="ᄶᅥᆯ" to="질서"/>
+			<HanSubst from="ᄶᅥᆯ" to="설정"/>
 			<HanSubst from="ᄶᅥᆷ" to="시점"/>
 			<HanSubst from="ᄶᅥᆼ" to="성장"/>
 			<HanSubst from="ᄶᅦ" to="자세"/>
